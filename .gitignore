@@ -8,3 +8,4 @@ Gemfile.lock
 style.png
 .DS_Store
 local.sh
+new_post.py

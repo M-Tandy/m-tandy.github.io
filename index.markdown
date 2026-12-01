@@ -4,3 +4,5 @@
 
 layout: home
 ---
+
+Hi. I'm Matthew Tandy. This is my blog. I aim to have a new post each weekday. You can read more about me in my [about section](/about).
