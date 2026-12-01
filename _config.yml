@@ -21,7 +21,9 @@
 domain: m-tandy.github.io
 url: https://m-tandy.github.io
 title: Tandy's blog
-email: mltandy2016@gmail.com
+authur:
+  name: Matthew Tandy
+  email: mltandy2016@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   Currently under construction.
 baseurl: "" # the subpath of your site, e.g. /blog
@@ -29,9 +31,21 @@ url: "" # the base hostname & protocol for your site, e.g. http://example.com
 github_username:  M-Tandy
 
 # Build settings
-theme: minima
+# remote_theme: jekyll/minima
 plugins:
+  - jekyll-remote-theme
   - jekyll-feed
+  - jekyll-seo-tag
+
+remote_theme: "jekyll/minima@7e657bf"
+
+minima:
+  skin: auto
+  social_links:
+    - title: M-Tandy on GitHub
+      icon: github
+      url: "https://github.com/M-Tandy"
+# theme: minima
 
 # Exclude from processing.
 # The following items will not be processed, by default.
