@@ -21,9 +21,8 @@
 domain: m-tandy.github.io
 url: https://m-tandy.github.io
 title: Tandy's blog
-authur:
+author:
   name: Matthew Tandy
-  email: mltandy2016@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   Currently under construction.
 baseurl: "" # the subpath of your site, e.g. /blog
