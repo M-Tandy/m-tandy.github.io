@@ -44,6 +44,9 @@ minima:
     - title: M-Tandy on GitHub
       icon: github
       url: "https://github.com/M-Tandy"
+    - title: Linkedin
+      icon: linkedin
+      url: "www.linkedin.com/in/matthew-tandy-88623a180"
 # theme: minima
 
 # Exclude from processing.
