@@ -24,7 +24,7 @@ title: Tandy's blog
 author:
   name: Matthew Tandy
 description: >- # this means to ignore newlines until "baseurl:"
-  Currently under construction.
+  My thoughts on programming, photography and other phings.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
 github_username:  M-Tandy
